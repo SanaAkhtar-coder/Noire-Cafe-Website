@@ -52,9 +52,9 @@ Noiré comes from *noir*, the French word for black. In French, *café noir* mea
 ## Group Members
 | Name | Roll Number | Contribution |
 |------|-------------|--------------|
-| Sana Akhtar | 26f-0667 | [what Sana did] |
-| Komal Zubair | 26f-0679 | [what Komal did] |
-| Zainab Fatima | 26f-0640 | [what Zainab did] |
+| Sana Akhtar | 26f- | [what Sana did] |
+| Komal Zubair | 26f- | [what Komal did] |
+| Zainab Fatima | 26f- | [what Zainab did] |
 
 ## Acknowledgements
 - Developed for the ICT course at the National University of Computer and Emerging Sciences, Faisalabad-Chiniot Campus, Fall 2026.
