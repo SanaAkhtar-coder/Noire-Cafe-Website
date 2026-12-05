@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Noiré Café | Contact Us</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header and navigation menu -->
+  <header>
+    <div class="container">
+      <a href="index.html" class="brand"><span class="brand-mark">N</span>Noiré</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Page banner -->
+    <section class="page-banner">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>Want to book a table, plan a group visit or share feedback? Send us a message.</p>
+      </div>
+    </section>
+
+    <!-- Contact details and form -->
+    <section class="section">
+      <div class="container">
+
+        <!-- Left side: contact details -->
+        <div class="contact-details">
+          <h2>Get in Touch</h2>
+          <p>Visit us, call us or fill in the form. We are happy to help.</p>
+
+          <h3>Address</h3>
+          <p>123 Example Road,<br>Faisalabad, Pakistan<br>(sample address - fictional café)</p>
+
+          <h3>Phone</h3>
+          <p>+92 300 0000000 (sample number)</p>
+
+          <h3>Email</h3>
+          <p><a href="mailto:hello@noire.example">hello@noire.example</a></p>
+
+          <h3>Opening Hours</h3>
+          <p>Monday to Saturday: 8:00 AM - 11:00 PM<br>
+             Sunday: 10:00 AM - 10:00 PM</p>
+        </div>
+
+        <!-- Right side: the contact form -->
+        <form class="contact-form" method="post" action="#">
+          <h2>Send Us a Message</h2>
+
+          <label for="fullname">Full Name</label>
+          <input type="text" id="fullname" name="fullname" class="field">
+
+          <label for="email">Email Address</label>
+          <input type="text" id="email" name="email" class="field">
+
+          <label for="phone">Phone Number</label>
+          <input type="text" id="phone" name="phone" class="field">
+
+          <label for="subject">What is your message about?</label>
+          <select id="subject" name="subject" class="field">
+            <option value="table">Table booking</option>
+            <option value="group">Group or birthday visit</option>
+            <option value="menu">Question about the menu</option>
+            <option value="feedback">Feedback</option>
+            <option value="other">Something else</option>
+          </select>
+
+          <p class="question">How should we reply?</p>
+          <input type="radio" id="reply-email" name="reply" value="email">
+          <label for="reply-email" class="option">By email</label>
+          <input type="radio" id="reply-phone" name="reply" value="phone">
+          <label for="reply-phone" class="option">By phone</label>
+
+          <label for="message">Your Message</label>
+          <textarea id="message" name="message" rows="5" cols="40" class="field"></textarea>
+
+          <p>
+            <input type="checkbox" id="updates" name="updates" value="yes">
+            <label for="updates" class="option">Tell me about new menu items by email</label>
+          </p>
+
+          <input type="submit" value="Send Message" class="btn">
+          <input type="reset" value="Clear Form" class="btn btn-outline">
+
+          <p class="form-note">Note: this website uses only HTML and CSS, so the form shows the
+             layout only. A real café would connect it to a server to receive messages.</p>
+        </form>
+
+      </div>
+    </section>
+
+    <!-- Frequently asked questions -->
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="center">Frequently Asked Questions</h2>
+
+        <dl class="faq">
+          <dt>Do I need to book a table?</dt>
+          <dd>Not for small groups. If you are coming with six or more people, please send us
+              a message with the date and time.</dd>
+
+          <dt>Can I take my order away?</dt>
+          <dd>Yes. Every drink and bake on our menu can be taken away.</dd>
+
+          <dt>Can we hold a study group or birthday here?</dt>
+          <dd>Yes. Choose "Group or birthday visit" in the form and tell us how many guests
+              are coming.</dd>
+
+          <dt>Are these real prices and contact details?</dt>
+          <dd>No. Noiré Café is a fictional business made for a university project, so the
+              address, phone number, e-mail address and prices are samples.</dd>
+        </dl>
+      </div>
+    </section>
+
+    
+    <!-- Map -->
+    <section class="section">
+      <div class="container">
+        <h2 class="center">Find Us</h2>
+        <p class="section-intro">The map shows the area only, because Noiré Café is a fictional business.</p>
+        <iframe class="map" src="https://maps.google.com/maps?q=Faisalabad&z=13&output=embed"></iframe>
+      </div>
+    </section>
+    
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-col">
+        <h3>Noiré Café</h3>
+        <p>Coffee, bakes and desserts in a calm, friendly place.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About and Photo Credits</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <p>123 Example Road, Faisalabad (sample address)<br>
+           +92 300 0000000 (sample number)<br>
+           hello@noire.example</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>Copyright 2026 Noiré Café. A fictional business made for the ICT Project (HTML and CSS).</p>
+    </div>
+  </footer>
+
+</body>
+</html>
